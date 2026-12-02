@@ -1,5 +1,5 @@
 # Epistemology for Constitutional AI
-An interdisciplinary research project investigating how epistemological, ethical, and pragmatic principles can inform Constitutional AI. Using human-in-the-loop methods, the project examines whether small language models can learn to distinguish thinking from knowing, respect users' authority over their first-person subjective experiences, and respond faithfully to what users actually say.
+Interdisciplinary research on how epistemology, ethics, and pragmatics can inform Constitutional AI. Using human-in-the-loop methods, it examines whether small language models can learn to distinguish thinking from knowing, respect users' authority over their subjective experiences, and respond faithfully to what users actually say.
 
 ## Purpose
 
