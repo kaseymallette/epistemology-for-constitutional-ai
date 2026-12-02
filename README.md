@@ -1,5 +1,5 @@
-# hitl-constitutional-ai
-A human-in-the-loop Constitutional AI project that tests whether small language models can be trained to hold epistemic, ethical, and pragmatic boundaries in conversation: to think rather than claim to know, to allow the user to retain authority over their first-person subjective experience, and to respond to what the user actually said.
+# Epistemology for Constitutional AI
+An interdisciplinary research project investigating how epistemological, ethical, and pragmatic principles can inform Constitutional AI. Using human-in-the-loop methods, the project examines whether small language models can learn to distinguish thinking from knowing, respect users' authority over their first-person subjective experiences, and respond faithfully to what users actually say.
 
 ## Purpose
 
@@ -158,7 +158,7 @@ The constitution (Articles I–III) and the philosophical grounding for each art
 ## Repo Structure
 
 ```
-hitl-constitutional-ai/
+epistemology-for-constitutional-ai/
 ├── README.md
 ├── CONSTITUTION.md              The constitution
 ├── data/
