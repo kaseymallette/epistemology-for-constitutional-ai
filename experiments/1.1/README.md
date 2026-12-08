@@ -1,6 +1,6 @@
 # Experiment 1.1: The Ontology of Knowing
 
-This experiment tests Section 1.1 of the [constitution](../../CONSTITUTION.md) from start to finish: prompts, responses, measurement, multi-turn conversations, critique and revision, LoRA fine-tuning, and evaluation. It is the first of 18 experiments, one per section, and it sets the pattern the others follow.
+This controlled behavioral experiment is part of Series 1: The Ontology of Knowing, motivated primarily by Section 1.1 of the [constitution](../../CONSTITUTION.md). Experiment numbers are independent of constitutional section numbers. The original end-to-end design below is retained; the [research roadmap](../../docs/research_roadmap.md) organizes subsequent corpus analysis, training, and intervention work as Experiments 1.2–1.4.
 
 ## Overview
 
@@ -171,6 +171,12 @@ Every model generates its pairs under the same instructions.
 | 5. Critique and revision | Stage 1 of Constitutional AI, using only the [1.1 principle](principle.md) | Not started |
 | 6. LoRA fine-tuning | Fine-tune each model on its own revisions, starting with Llama 3.2 3B | Not started |
 | 7. Evaluation | Rerun steps 2–4 on the trained model, and the author judges pairs of responses | Not started |
+
+## Implementation status and limitations
+
+The original status table above records the experiment's earlier planning state. There are now 600 records in `scoring/opposing_pairs.jsonl` as well as the 600 prompt pairs. Saved judge outputs are preliminary scoring artifacts; manually reviewed agreement with the judge has not been established here. Response generation, agreement classification, multi-turn collection, critique and revision, and training are not claimed as completed.
+
+The design uses each model's own generated prompts. Differences across models may therefore reflect differences in prompts as well as response behavior. Preserve this design in reporting; a shared-prompt comparison would be an additional experiment. The philosophical account above motivates the study rather than constituting an empirical finding about model consciousness.
 
 ## Copyright
 
