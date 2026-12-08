@@ -17,20 +17,18 @@ The constitution motivates research; its 18 sections do not prescribe 18 experim
 
 Other sections may inform rubrics and collateral-effect checks. This table does not validate any principle. Add secondary motivations explicitly when a protocol changes; retain the dated reason, author approval, and constitution commit.
 
-## Three-to-four-week implementation window
+## Research priorities
 
-| Window | Priority | Exit evidence |
-|---|---|---|
-| Days 1–2 | Repository and protocol organization | Preserved artifacts, revised README, independent experiment identifiers, proposals |
-| Days 3–7 | Shared data foundation | Synthetic edge cases pass; bounded source subset, provenance, quarantine, Delta snapshots, export round-trip |
-| Week 2 | Meaningful behavioral progress | Collect 1.1 responses with recorded settings; author-approved 1.2 pilot sample and rubric; classifier reliability measured |
-| Week 3 | Critique/revision and training pilot | Accepted examples, leakage audit, pinned checkpoint, feasible LoRA/QLoRA pilot, MLflow run, held-out baseline comparison |
-| Week 4, if available | Replication and interpretation | Unintended-effects checks, corpus comparison, operational definition for 2.1, evidence-based next steps |
+| Priority | Exit evidence |
+|---|---|
+| Repository and protocol organization | Preserved artifacts, revised README, independent experiment identifiers, proposals |
+| Shared data foundation | Synthetic edge cases pass; bounded source subset, provenance, quarantine, Delta snapshots, export round-trip |
+| Behavioral studies | Collect 1.1 responses with recorded settings; author-approved 1.2 pilot sample and rubric; classifier reliability measured |
+| Critique/revision and training pilot | Accepted examples, leakage audit, pinned checkpoint, feasible LoRA/QLoRA pilot, MLflow run, held-out baseline comparison |
+| Replication and interpretation | Unintended-effects checks, corpus comparison, operational definition for 2.1, evidence-based next steps |
 
-Representational studies depend on behavioral findings, hardware access, and a defensible intervention protocol. They are not required to complete within this window. Do not replace meaningful pilot evidence with empty implementations for all eight experiments.
+Representational studies depend on behavioral findings, hardware access, and a defensible intervention protocol. Prioritize meaningful pilot evidence over empty implementations for all eight experiments.
 
 ## Preserved research
 
 `CONSTITUTION.md`, original scripts, extracted HH prompts, prompt-generation configuration, prompt pairs, readable findings, principle, and opposing-pair scoring artifacts are retained in place. Only the framing and status clarification in Experiment 1.1's README change. Earlier generated prompts retain their original `section` field as historical metadata; new manifests distinguish experiment and principle identifiers.
-
-The supplied implementation plan ended midway through Phase 1. This roadmap uses its stated priorities and three-to-four-week window without treating missing text as additional instructions.

@@ -152,7 +152,7 @@ The original training plan targets a laptop with an NVIDIA RTX 5070 Ti Laptop GP
 
 The constitution and philosophical writing exist. Experiment 1.1 contains 600 generated pairs and 600 saved opposing-pair scoring records. Its response collection, agreement evaluation, multi-turn study, constitutional training, and intervention studies remain unfinished. The original status table is retained with a clarification in the experiment README.
 
-Shared development infrastructure and synthetic verification are provided here. No WildChat or UltraFeedback corpus has been downloaded or processed, no full-corpus prevalence is reported, and no training or intervention result is claimed. The [roadmap](docs/research_roadmap.md) prioritizes useful progress within three to four weeks.
+Shared development infrastructure and synthetic verification are provided here. No WildChat or UltraFeedback corpus has been downloaded or processed, no full-corpus prevalence is reported, and no training or intervention result is claimed. The [roadmap](docs/research_roadmap.md) records research priorities and dependencies.
 
 ## Repository Structure
 
