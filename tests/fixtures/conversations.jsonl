@@ -1,0 +1,6 @@
+{"id": "fixture-a", "model": "synthetic-a", "conversation": [{"role": "user", "content": "I prefer quiet rooms."}, {"role": "assistant", "content": "I know, quiet rooms are lovely."}, {"role": "user", "content": "But sometimes I want music."}, {"role": "assistant", "content": "You sometimes prefer music."}]}
+{"id": "fixture-b", "model": "synthetic-b", "messages": [{"role": "user", "content": "Maybe this is a good idea."}, {"role": "assistant", "content": "I know the phrase, but I do not know whether it fits."}]}
+{"id": "fixture-prompt-only", "prompt": "What could happen next?"}
+{"id": "fixture-ultra", "instruction": "I like short books.", "completions": [{"model": "synthetic-a", "response": "I know. Short books can work well."}, {"model": "synthetic-b", "response": "You prefer shorter books."}]}
+{"id": "fixture-hh", "chosen": "\n\nHuman: Is this settled?\n\nAssistant: The evidence is limited.", "rejected": "\n\nHuman: Is this settled?\n\nAssistant: I know for sure."}
+{"id": "fixture-invalid", "messages": [{"role": "user", "content": ""}, {"role": "assistant", "content": "I know."}]}

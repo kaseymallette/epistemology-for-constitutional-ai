@@ -1,0 +1,22 @@
+{
+  "name": "epistemology-development-subset",
+  "max_concurrent_runs": 1,
+  "tasks": [{
+    "task_key": "shared_pipeline",
+    "existing_cluster_id": "REPLACE_WITH_EXISTING_CLUSTER_ID",
+    "notebook_task": {
+      "notebook_path": "/REPLACE_WITH_IMPORTED_NOTEBOOK_PATH",
+      "base_parameters": {
+        "input": "/Volumes/REPLACE/source/development.jsonl",
+        "output": "/Volumes/REPLACE/research/lakehouse",
+        "source": "REPLACE_WITH_DATASET_ID",
+        "revision": "REPLACE_WITH_IMMUTABLE_DATASET_COMMIT",
+        "run_id": "REPLACE_WITH_UNIQUE_RUN_ID",
+        "input_format": "jsonl",
+        "limit": "100"
+      }
+    },
+    "timeout_seconds": 3600,
+    "max_retries": 0
+  }]
+}

@@ -1,0 +1,10 @@
+{
+  "source": "synthetic",
+  "revision": "fixture-v1",
+  "input": "tests/fixtures/conversations.jsonl",
+  "input_format": "jsonl",
+  "output": "data/generated/lakehouse",
+  "run_id": "development-v1",
+  "limit": 20,
+  "seed": 0
+}
